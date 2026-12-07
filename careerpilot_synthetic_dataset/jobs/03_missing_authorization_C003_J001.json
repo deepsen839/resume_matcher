@@ -1,0 +1,36 @@
+{
+  "candidate": {
+    "candidate_id": "C003",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "experience_years": 5,
+    "education": {
+      "level": "Master",
+      "field": "Computer Applications"
+    },
+    "preferred_locations": [
+      "Remote",
+      "Bengaluru"
+    ],
+    "notice_period_days": 45,
+    "work_authorization": null
+  },
+  "job": {
+    "job_id": "J001",
+    "title": "Python Backend Developer",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  }
+}

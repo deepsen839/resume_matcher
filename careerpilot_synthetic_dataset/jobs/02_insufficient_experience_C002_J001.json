@@ -1,0 +1,34 @@
+{
+  "candidate": {
+    "candidate_id": "C002",
+    "skills": [
+      "Python",
+      "Django",
+      "SQL"
+    ],
+    "experience_years": 1,
+    "education": {
+      "level": "Bachelor",
+      "field": "Information Technology"
+    },
+    "preferred_locations": [
+      "Kolkata"
+    ],
+    "notice_period_days": 15,
+    "work_authorization": "India"
+  },
+  "job": {
+    "job_id": "J001",
+    "title": "Python Backend Developer",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  }
+}

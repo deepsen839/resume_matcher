@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Jordan Sample
+Candidate ID: C010
+Email: c010@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+4 years of professional experience.
+
+TECHNICAL SKILLS
+Python, FastAPI, PostgreSQL, Redis, Docker
+
+EDUCATION
+Bachelor in Information Systems
+
+PREFERRED LOCATIONS
+Kolkata, Remote
+
+NOTICE PERIOD
+30 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Harper Synthetic
+Candidate ID: C008
+Email: c008@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+3 years of professional experience.
+
+TECHNICAL SKILLS
+Python, RAG, LangGraph, LLM, FastAPI
+
+EDUCATION
+Bachelor in Computer Science
+
+PREFERRED LOCATIONS
+Remote, Kolkata
+
+NOTICE PERIOD
+15 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

@@ -1,0 +1,37 @@
+{
+  "candidate": {
+    "candidate_id": "C001",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ],
+    "experience_years": 4,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Science"
+    },
+    "preferred_locations": [
+      "Remote",
+      "Kolkata"
+    ],
+    "notice_period_days": 30,
+    "work_authorization": "India"
+  },
+  "job": {
+    "job_id": "J005",
+    "title": "Backend Engineer \u2014 Conflicting Requirements",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": [
+      "minimum_experience: 7"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "candidate": {
+    "candidate_id": "C008",
+    "skills": [
+      "Python",
+      "RAG",
+      "LangGraph",
+      "LLM",
+      "FastAPI"
+    ],
+    "experience_years": 3,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Science"
+    },
+    "preferred_locations": [
+      "Remote",
+      "Kolkata"
+    ],
+    "notice_period_days": 15,
+    "work_authorization": "India"
+  },
+  "job": {
+    "job_id": "J004",
+    "title": "GenAI / RAG Engineer",
+    "mandatory_skills": [
+      "Python",
+      "RAG",
+      "LangGraph",
+      "FastAPI"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  }
+}

@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Finley Demo
+Candidate ID: C006
+Email: c006@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+7 years of professional experience.
+
+TECHNICAL SKILLS
+Python, SQL, Machine Learning, Docker, Pandas
+
+EDUCATION
+Master in Data Science
+
+PREFERRED LOCATIONS
+Kolkata, Remote
+
+NOTICE PERIOD
+30 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

@@ -1,0 +1,34 @@
+{
+  "candidate": {
+    "candidate_id": "C007",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "experience_years": null,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Science"
+    },
+    "preferred_locations": [
+      "Remote"
+    ],
+    "notice_period_days": null,
+    "work_authorization": "India"
+  },
+  "job": {
+    "job_id": "J001",
+    "title": "Python Backend Developer",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  }
+}

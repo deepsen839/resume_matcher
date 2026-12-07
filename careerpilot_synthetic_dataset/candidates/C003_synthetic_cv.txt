@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Casey Fiction
+Candidate ID: C003
+Email: c003@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+5 years of professional experience.
+
+TECHNICAL SKILLS
+Python, FastAPI, Docker, PostgreSQL
+
+EDUCATION
+Master in Computer Applications
+
+PREFERRED LOCATIONS
+Remote, Bengaluru
+
+NOTICE PERIOD
+45 days
+
+WORK AUTHORIZATION
+Not specified
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

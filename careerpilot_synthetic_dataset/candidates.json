@@ -1,0 +1,209 @@
+[
+  {
+    "candidate_id": "C001",
+    "full_name": "Avery Example",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ],
+    "experience_years": 4,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Science"
+    },
+    "preferred_locations": [
+      "Remote",
+      "Kolkata"
+    ],
+    "notice_period_days": 30,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C002",
+    "full_name": "Blake Sample",
+    "skills": [
+      "Python",
+      "Django",
+      "SQL"
+    ],
+    "experience_years": 1,
+    "education": {
+      "level": "Bachelor",
+      "field": "Information Technology"
+    },
+    "preferred_locations": [
+      "Kolkata"
+    ],
+    "notice_period_days": 15,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C003",
+    "full_name": "Casey Fiction",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "experience_years": 5,
+    "education": {
+      "level": "Master",
+      "field": "Computer Applications"
+    },
+    "preferred_locations": [
+      "Remote",
+      "Bengaluru"
+    ],
+    "notice_period_days": 45,
+    "work_authorization": null
+  },
+  {
+    "candidate_id": "C004",
+    "full_name": "Drew Placeholder",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "Microservices"
+    ],
+    "experience_years": 6,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Engineering"
+    },
+    "preferred_locations": [
+      "Pune",
+      "Remote"
+    ],
+    "notice_period_days": 30,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C005",
+    "full_name": "Emery Fictional",
+    "skills": [
+      "Python",
+      "React",
+      "FastAPI",
+      "JavaScript"
+    ],
+    "experience_years": 3,
+    "education": {
+      "level": "Diploma",
+      "field": "Software Development"
+    },
+    "preferred_locations": [
+      "Remote"
+    ],
+    "notice_period_days": 60,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C006",
+    "full_name": "Finley Demo",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Docker",
+      "Pandas"
+    ],
+    "experience_years": 7,
+    "education": {
+      "level": "Master",
+      "field": "Data Science"
+    },
+    "preferred_locations": [
+      "Kolkata",
+      "Remote"
+    ],
+    "notice_period_days": 30,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C007",
+    "full_name": "Gray Testcase",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "experience_years": null,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Science"
+    },
+    "preferred_locations": [
+      "Remote"
+    ],
+    "notice_period_days": null,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C008",
+    "full_name": "Harper Synthetic",
+    "skills": [
+      "Python",
+      "RAG",
+      "LangGraph",
+      "LLM",
+      "FastAPI"
+    ],
+    "experience_years": 3,
+    "education": {
+      "level": "Bachelor",
+      "field": "Computer Science"
+    },
+    "preferred_locations": [
+      "Remote",
+      "Kolkata"
+    ],
+    "notice_period_days": 15,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C009",
+    "full_name": "Indigo Example",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "experience_years": 2,
+    "education": {
+      "level": "Bachelor",
+      "field": "Web Technologies"
+    },
+    "preferred_locations": [
+      "Remote"
+    ],
+    "notice_period_days": 30,
+    "work_authorization": "India"
+  },
+  {
+    "candidate_id": "C010",
+    "full_name": "Jordan Sample",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "experience_years": 4,
+    "education": {
+      "level": "Bachelor",
+      "field": "Information Systems"
+    },
+    "preferred_locations": [
+      "Kolkata",
+      "Remote"
+    ],
+    "notice_period_days": 30,
+    "work_authorization": "India"
+  }
+]

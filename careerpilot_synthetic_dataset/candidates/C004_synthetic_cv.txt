@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Drew Placeholder
+Candidate ID: C004
+Email: c004@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+6 years of professional experience.
+
+TECHNICAL SKILLS
+Java, Spring Boot, SQL, Microservices
+
+EDUCATION
+Bachelor in Computer Engineering
+
+PREFERRED LOCATIONS
+Pune, Remote
+
+NOTICE PERIOD
+30 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

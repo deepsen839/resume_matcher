@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Indigo Example
+Candidate ID: C009
+Email: c009@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+2 years of professional experience.
+
+TECHNICAL SKILLS
+JavaScript, React, Node.js, MongoDB
+
+EDUCATION
+Bachelor in Web Technologies
+
+PREFERRED LOCATIONS
+Remote
+
+NOTICE PERIOD
+30 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

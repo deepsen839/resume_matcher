@@ -1,0 +1,75 @@
+[
+  {
+    "job_id": "J001",
+    "title": "Python Backend Developer",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  },
+  {
+    "job_id": "J002",
+    "title": "Junior Django Developer",
+    "mandatory_skills": [
+      "Python",
+      "Django",
+      "SQL"
+    ],
+    "minimum_experience_years": 2,
+    "location": "Kolkata",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  },
+  {
+    "job_id": "J003",
+    "title": "Machine Learning Engineer",
+    "mandatory_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL",
+      "Docker"
+    ],
+    "minimum_experience_years": 5,
+    "location": "Remote",
+    "minimum_education_level": "Master",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  },
+  {
+    "job_id": "J004",
+    "title": "GenAI / RAG Engineer",
+    "mandatory_skills": [
+      "Python",
+      "RAG",
+      "LangGraph",
+      "FastAPI"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": []
+  },
+  {
+    "job_id": "J005",
+    "title": "Backend Engineer \u2014 Conflicting Requirements",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "minimum_experience_years": 3,
+    "location": "Remote",
+    "minimum_education_level": "Bachelor",
+    "required_work_authorization": "India",
+    "employment_restrictions": [
+      "minimum_experience: 7"
+    ]
+  }
+]

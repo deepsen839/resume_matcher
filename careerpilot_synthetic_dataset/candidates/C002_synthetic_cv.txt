@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Blake Sample
+Candidate ID: C002
+Email: c002@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+1 years of professional experience.
+
+TECHNICAL SKILLS
+Python, Django, SQL
+
+EDUCATION
+Bachelor in Information Technology
+
+PREFERRED LOCATIONS
+Kolkata
+
+NOTICE PERIOD
+15 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

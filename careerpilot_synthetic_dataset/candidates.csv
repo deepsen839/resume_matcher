@@ -1,0 +1,11 @@
+candidate_id,full_name,skills,experience_years,education_level,education_field,preferred_locations,notice_period_days,work_authorization
+C001,Avery Example,"Python, FastAPI, SQL, Docker",4,Bachelor,Computer Science,"Remote, Kolkata",30,India
+C002,Blake Sample,"Python, Django, SQL",1,Bachelor,Information Technology,Kolkata,15,India
+C003,Casey Fiction,"Python, FastAPI, Docker, PostgreSQL",5,Master,Computer Applications,"Remote, Bengaluru",45,
+C004,Drew Placeholder,"Java, Spring Boot, SQL, Microservices",6,Bachelor,Computer Engineering,"Pune, Remote",30,India
+C005,Emery Fictional,"Python, React, FastAPI, JavaScript",3,Diploma,Software Development,Remote,60,India
+C006,Finley Demo,"Python, SQL, Machine Learning, Docker, Pandas",7,Master,Data Science,"Kolkata, Remote",30,India
+C007,Gray Testcase,"Python, FastAPI, SQL",,Bachelor,Computer Science,Remote,,India
+C008,Harper Synthetic,"Python, RAG, LangGraph, LLM, FastAPI",3,Bachelor,Computer Science,"Remote, Kolkata",15,India
+C009,Indigo Example,"JavaScript, React, Node.js, MongoDB",2,Bachelor,Web Technologies,Remote,30,India
+C010,Jordan Sample,"Python, FastAPI, PostgreSQL, Redis, Docker",4,Bachelor,Information Systems,"Kolkata, Remote",30,India

@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Gray Testcase
+Candidate ID: C007
+Email: c007@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+Not specified.
+
+TECHNICAL SKILLS
+Python, FastAPI, SQL
+
+EDUCATION
+Bachelor in Computer Science
+
+PREFERRED LOCATIONS
+Remote
+
+NOTICE PERIOD
+Not specified
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.

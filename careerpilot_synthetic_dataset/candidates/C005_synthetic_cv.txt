@@ -1,0 +1,27 @@
+SYNTHETIC RESUME — FICTIONAL TEST DATA ONLY
+
+Name: Emery Fictional
+Candidate ID: C005
+Email: c005@example.invalid
+
+PROFESSIONAL SUMMARY
+Fictional candidate profile prepared only to test CareerPilot AI.
+3 years of professional experience.
+
+TECHNICAL SKILLS
+Python, React, FastAPI, JavaScript
+
+EDUCATION
+Diploma in Software Development
+
+PREFERRED LOCATIONS
+Remote
+
+NOTICE PERIOD
+60 days
+
+WORK AUTHORIZATION
+India
+
+DISCLAIMER
+All information in this CV is invented. It does not describe a real person.
