@@ -1,0 +1,41 @@
+services:
+  careerpilot-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: careerpilot-ai-api:1.1
+    container_name: careerpilot-api
+    expose:
+      - "8000"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  careerpilot-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: careerpilot-ai-frontend:1.0
+    container_name: careerpilot-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      careerpilot-api:
+        condition: service_healthy
+    restart: unless-stopped
